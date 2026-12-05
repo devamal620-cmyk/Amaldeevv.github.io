@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ഗൂഗിളിൽ സെർച്ച് ചെയ്യുമ്പോൾ വരാനുള്ള വിവരങ്ങൾ -->
+    <title>Amaldev | Nexus Edits FX & Gaming</title>
+    <meta name="description" content="Official profile of Amaldev (Nexus Edits FX). Check out my Instagram edits, YouTube channel, and Free Fire Max UID.">
+    <meta name="keywords" content="Amaldev, Nexus Edits FX, AMA_LL, AMAL_DEEVV, Free Fire Max UID, Video Editor Kerala">
+    
+    <!-- Google Search Console വെരിഫിക്കേഷൻ ടാഗ് ഇവിടെ പേസ്റ്റ് ചെയ്യുക -->
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background: linear-gradient(135deg, #0d0d12, #1a1a2e, #16213e);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 20px;
+            padding: 35px 25px;
+            width: 100%;
+            max-width: 420px;
+            text-align: center;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.5);
+        }
+        .avatar {
+            width: 95px;
+            height: 95px;
+            border-radius: 50%;
+            background: linear-gradient(45deg, #ff0055, #00d4ff);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 36px;
+            font-weight: bold;
+            margin: 0 auto 15px;
+            box-shadow: 0 0 20px rgba(0, 212, 255, 0.4);
+        }
+        h1 {
+            font-size: 26px;
+            letter-spacing: 1px;
+            margin-bottom: 5px;
+        }
+        .tagline {
+            color: #00d4ff;
+            font-size: 14px;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+        .bio {
+            font-size: 14px;
+            color: #cccccc;
+            line-height: 1.5;
+            margin-bottom: 25px;
+        }
+        .uid-box {
+            background: rgba(255, 165, 0, 0.12);
+            border: 1px dashed #ffa500;
+            border-radius: 12px;
+            padding: 12px;
+            margin-bottom: 25px;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+        .uid-box:active {
+            transform: scale(0.97);
+        }
+        .uid-label {
+            font-size: 12px;
+            color: #ffa500;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+        }
+        .uid-number {
+            font-size: 18px;
+            font-weight: bold;
+            margin-top: 4px;
+            letter-spacing: 1.5px;
+        }
+        .copy-hint {
+            font-size: 11px;
+            color: #aaa;
+            margin-top: 3px;
+        }
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+        .btn {
+            display: block;
+            text-decoration: none;
+            color: #fff;
+            padding: 14px;
+            border-radius: 12px;
+            font-weight: 600;
+            font-size: 15px;
+            transition: 0.3s;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+        }
+        .btn-yt {
+            background: linear-gradient(90deg, #ff0000, #cc0000);
+        }
+        .btn-ig-edit {
+            background: linear-gradient(90deg, #833ab4, #fd1d1d, #fcb045);
+        }
+        .btn-ig-main {
+            background: rgba(255, 255, 255, 0.08);
+        }
+        .btn:hover {
+            transform: translateY(-2px);
+            opacity: 0.92;
+        }
+        .footer {
+            margin-top: 25px;
+            font-size: 12px;
+            color: #777;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <div class="avatar">A</div>
+        <h1>AMALDEV</h1>
+        <div class="tagline">Video Editor • Creator • Gamer</div>
+        <p class="bio">Welcome to my official space! Check out my movie edits on Nexus Edits FX, watch my videos on YouTube, or team up with me in Free Fire Max.</p>
+
+        <!-- Free Fire UID ബോക്സ് (തൊട്ടാൽ കോപ്പി ആകും) -->
+        <div class="uid-box" onclick="copyUID()">
+            <div class="uid-label">Free Fire Max UID</div>
+            <div class="uid-number" id="ff-uid">1234567890</div>
+            <div class="copy-hint" id="copy-msg">Tap to copy UID</div>
+        </div>
+
+        <div class="links">
+            <!-- YouTube ലിങ്ക് താഴെ href="#" എന്നിടത്ത് മാറ്റുക -->
+            <a href="https://youtube.com/@നിന്റെ-ചാനൽ" target="_blank" class="btn btn-yt">YouTube Channel</a>
+            
+            <!-- Instagram എഡിറ്റിംഗ് പേജ് ലിങ്ക് -->
+            <a href="https://instagram.com/നിന്റെ_എഡിറ്റ്_പേജ്" target="_blank" class="btn btn-ig-edit">Instagram • Nexus Edits FX</a>
+            
+            <!-- പേഴ്സണൽ Instagram ലിങ്ക് -->
+            <a href="https://instagram.com/AMA_LL" target="_blank" class="btn btn-ig-main">Instagram • @AMA_LL</a>
+            <a href="https://instagram.com/AMAL_DEEVV" target="_blank" class="btn btn-ig-main">Instagram • @AMAL_DEEVV</a>
+        </div>
+
+        <div class="footer">
+            © 2026 Amaldev • Palakkad, Kerala
+        </div>
+    </div>
+
+    <script>
+        function copyUID() {
+            const uid = document.getElementById("ff-uid").innerText;
+            navigator.clipboard.writeText(uid);
+            const msg = document.getElementById("copy-msg");
+            msg.innerText = "UID Copied!";
+            msg.style.color = "#00ff88";
+            setTimeout(() => {
+                msg.innerText = "Tap to copy UID";
